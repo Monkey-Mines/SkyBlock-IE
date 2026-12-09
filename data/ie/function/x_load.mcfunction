@@ -9,7 +9,11 @@ scoreboard objectives add ie_timers dummy
 scoreboard objectives add ie_episode_timer dummy
 scoreboard objectives add ie_episode_num dummy
 scoreboard objectives add ie_deathCount deathCount {"text":"DEATHS","color":"yellow","bold":true}
-scoreboard objectives add ie_hp health {"text":"DEATHS","color":"yellow","bold":true}
+scoreboard objectives add ie_hp health
+scoreboard objectives add ie_advancement_count dummy
+scoreboard objectives add ie_score_display dummy {"text":"SKYBLOCK BROS","color":"yellow","bold":true}
+# CHANGE THIS
+scoreboard objectives add ie_prev dummy
 
 #20 ticks=1s, 60 secs=1m, 1200 ticks=1m
 scoreboard objectives add ie_const dummy

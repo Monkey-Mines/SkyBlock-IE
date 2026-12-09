@@ -11,7 +11,10 @@ scoreboard objectives remove ie_deathCount
 scoreboard objectives remove ie_hp
 scoreboard objectives remove ie_episode_timer
 scoreboard objectives remove ie_episode_num
-
+scoreboard objectives remove ie_advancement_count
+scoreboard objectives remove ie_score_display
+scoreboard objectives remove ie_prev
 
 # ------------ Misc ------------
 tag @a remove ie_firstJoin
+worldborder set 59,999,968
