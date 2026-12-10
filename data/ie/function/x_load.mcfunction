@@ -1,8 +1,7 @@
 # ------------ TRIGGERS ------------
-   # Public
 scoreboard objectives add CommandBook trigger
 scoreboard objectives add ie_book_ver dummy
-scoreboard objectives add ie_bordersize dummy {"text":"World Border Size","color":"dark_red","bold":true}
+scoreboard objectives add ie_border_size dummy {"text":"World Border Size","color":"dark_red","bold":true}
 scoreboard objectives add ie_zreload trigger
 scoreboard objectives add ie_exit minecraft.custom:minecraft.leave_game
 scoreboard objectives add ie_timers dummy
@@ -12,6 +11,8 @@ scoreboard objectives add ie_deathCount deathCount {"text":"DEATHS","color":"yel
 scoreboard objectives add ie_hp health
 scoreboard objectives add ie_advancement_count dummy
 scoreboard objectives add ie_score_display dummy {"text":"SKYBLOCK BROS","color":"yellow","bold":true}
+scoreboard objectives add ie_config dummy {"text":"CONFIGURATION","color":"yellow","bold":true}
+scoreboard objectives add ie_border_moving dummy
 # CHANGE THIS
 scoreboard objectives add ie_prev dummy
 

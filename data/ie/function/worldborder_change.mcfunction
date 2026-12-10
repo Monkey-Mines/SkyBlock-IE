@@ -1,2 +1,2 @@
 worldborder add 200 10
-scoreboard players .BorderSize ie_bordersize add 100
+scoreboard players .BorderSize ie_border_size add 100

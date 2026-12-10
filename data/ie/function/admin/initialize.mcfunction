@@ -11,6 +11,8 @@ worldborder damage amount 0
 tellraw @a {"color":"aqua","italic":false,"text":"World Border Incoming!"}
 # Border diameter shrink after 30 seconds
 worldborder set 500 30
+scoreboard players set BorderAddAmount ie_config 100
+scoreboard players set BorderShrinkAmount ie_config 10
 
 # ---------------------------------------
 # --------- DISPLAY SCOREBOARD ----------
@@ -21,7 +23,7 @@ scoreboard players set .DanAdv ie_prev -1
 scoreboard players set .KuyaAdv ie_prev -1
 scoreboard players set .DanDeaths ie_prev -1
 scoreboard players set .KuyaDeaths ie_prev -1
-scoreboard players add .BorderSize ie_bordersize 250
+scoreboard players add .BorderSize ie_border_size 250
 scoreboard players add WildWest_Dan ie_advancements 0
 scoreboard players add Kuya_BTB ie_advancements 0
 scoreboard players add WildWest_Dan ie_deaths 0
