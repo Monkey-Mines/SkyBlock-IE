@@ -17,4 +17,4 @@ scoreboard objectives remove ie_prev
 
 # ------------ Misc ------------
 tag @a remove ie_firstJoin
-worldborder set 59,999,968
+worldborder set 59999968
