@@ -6,8 +6,7 @@ execute as @a[scores={ie_exit=1..}] run scoreboard players reset @s ie_exit
 # ---------------------------------------
 # ------------ WORLD BORDER -------------
 # ---------------------------------------
-execute if score Border_Moving ie_border_moving matches 1 run function admin/border/border_grow
-execute if score Border_Moving ie_border_moving matches 2 run function admin/border/border_shrink
+execute as @a[scores={ie_death_trigger=1..}] run function ie:border/border_shrink
 
 # ---------------------------------------
 # ----------- DISPLAY SCORE -------------
@@ -15,14 +14,14 @@ execute if score Border_Moving ie_border_moving matches 2 run function admin/bor
    # Reset the change flag each tick to prevent multiple scores change in the same tick
 scoreboard players set .Dirty ie_prev 0
    # Flag if any live score differs from its cached value
-execute unless score .BorderSize ie_border_size = .BorderSize ie_prev run scoreboard players set .Dirty ie_prev 1
-execute unless score WildWest_Dan ie_advancements = .DanAdv ie_prev run scoreboard players set .Dirty ie_prev 1
-execute unless score Kuya_BTB ie_advancements = .KuyaAdv ie_prev run scoreboard players set .Dirty ie_prev 1
-execute unless score WildWest_Dan ie_deaths = .DanDeaths ie_prev run scoreboard players set .Dirty ie_prev 1
-execute unless score Kuya_BTB ie_deaths = .KuyaDeaths ie_prev run scoreboard players set .Dirty ie_prev 1
+execute unless score .BorderSize ie_config = .BorderSize ie_prev run scoreboard players set .Dirty ie_prev 1
+execute unless score WildWest_Dan ie_advancement_count = .DanAdv ie_prev run scoreboard players set .Dirty ie_prev 1
+execute unless score Kuya_BTB ie_advancement_count = .KuyaAdv ie_prev run scoreboard players set .Dirty ie_prev 1
+execute unless score WildWest_Dan ie_death_count = .DanDeaths ie_prev run scoreboard players set .Dirty ie_prev 1
+execute unless score Kuya_BTB ie_death_count = .KuyaDeaths ie_prev run scoreboard players set .Dirty ie_prev 1
 #DEBUG#
-execute unless score Dan_Cam ie_advancements = .CamAdv ie_prev run scoreboard players set .Dirty ie_prev 1
-execute unless score Dan_Cam ie_deaths = .CamDeaths ie_prev run scoreboard players set .Dirty ie_prev 1
+execute unless score Dan_Cam ie_advancement_count = .CamAdv ie_prev run scoreboard players set .Dirty ie_prev 1
+execute unless score Dan_Cam ie_death_count = .CamDeaths ie_prev run scoreboard players set .Dirty ie_prev 1
    # Only run the macro pipeline when something actually changed
 execute if score .Dirty ie_prev matches 1 run function ie:display/score_display_update
 
