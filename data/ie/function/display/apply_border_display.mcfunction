@@ -1,0 +1,1 @@
+$scoreboard players display name .BorderSize ie_score_display ["",{"text":"World Border:      ","color":"white"},{"text":"$(border_size)","color":"green"}]

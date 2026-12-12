@@ -1,3 +1,6 @@
+# Add the advancement to the player's advancement count
+scoreboard players add @s ie_advancement_count 1
+
 # Check if this advancement has already been claimed globally
 execute if score animal_friends ie_border_locks matches 1.. run return 0
 

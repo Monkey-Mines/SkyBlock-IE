@@ -1,7 +1,7 @@
 # Scoreboard Setup
 scoreboard objectives setdisplay list ie_hp
 scoreboard players set @a ie_death_count 0
-scoreboard players set Initialized ie_const 1
+scoreboard players set Initialized ie_config 1
 
 # ---------------------------------------
 # ------------ WORLD BORDER -------------

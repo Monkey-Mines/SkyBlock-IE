@@ -1,4 +1,3 @@
-$scoreboard players display name .BorderSize ie_score_display ["",{"text":"World Border:      ","color":"white"},{"text":"$(border_size)","color":"green"}]
 $scoreboard players display name .DanAdv ie_score_display ["",{"text":"Dan:                   ","color":"white"},{"text":"$(dan_adv)","color":"gold"}]
 $scoreboard players display name .KuyaAdv ie_score_display ["",{"text":"Kuya:                 ","color":"white"},{"text":"$(kuya_adv)","color":"gold"}]
 $scoreboard players display name .DanDeaths ie_score_display ["",{"text":"Dan:                   ","color":"white"},{"text":"$(dan_deaths)","color":"red"}]

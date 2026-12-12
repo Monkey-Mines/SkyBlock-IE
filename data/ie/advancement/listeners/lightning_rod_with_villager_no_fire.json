@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "minecraft:story/lightning_rod_with_villager_no_fire": true
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ie:advancements/t3_lightning_rod_with_villager_no_fire"
+  }
+}
