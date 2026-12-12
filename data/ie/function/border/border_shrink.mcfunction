@@ -22,9 +22,9 @@ execute store result storage ie:border size int 1 run scoreboard players get .Bo
 execute store result storage ie:border time int 1 run scoreboard players get .DoMoveSpeed ie_config
 
 # Announce the border shrink to all players
-title @a title {"bold":true,"color":"red","text":"A champion has fallen!"}
-execute if score .BorderSize ie_config matches ..7 run title @a subtitle [{"bold":false,"color":"gold","italic":true,"selector":"@s"},{"color":"gold","italic":true,"text":" died & shrank the border back to minimum!"}]
-execute if score .BorderSize ie_config matches 8.. run title @a subtitle [{"bold":false,"color":"gold","italic":true,"selector":"@s"},{"color":"gold","italic":true,"text":" died & shrank the border by "},{"color":"red","score":{"name":".TempShrink","objective":"ie_config"}},{"color":"gold","text":" blocks!"}]
+title @a title {"color":"red","text":"A champion has fallen!"}
+execute if score .BorderSize ie_config matches ..7 run title @a subtitle [{"color":"gold","italic":true,"selector":"@s"},{"color":"gold","italic":true,"text":" died & shrank the border back to minimum!"}]
+execute if score .BorderSize ie_config matches 8.. run title @a subtitle [{"color":"gold","italic":true,"selector":"@s"},{"color":"gold","italic":true,"text":" died & shrank the border by "},{"color":"red","score":{"name":".TempShrink","objective":"ie_config"}},{"color":"gold","text":" blocks!"}]
 
 # Do the thing
 function ie:border/border_do with storage ie:border

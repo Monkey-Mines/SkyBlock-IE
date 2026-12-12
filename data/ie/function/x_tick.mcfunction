@@ -9,6 +9,16 @@ execute as @a[scores={ie_exit=1..}] run scoreboard players reset @s ie_exit
 execute as @a[scores={ie_death_trigger=1..}] run function ie:border/border_shrink
 
 # ---------------------------------------
+# ----------- PLAYER TETHER -------------
+# ---------------------------------------
+execute if score .UseTether ie_config matches 1 run function ie:tether/tether_tick
+
+# ---------------------------------------
+# ----------- EPISODE TIMER -------------
+# ---------------------------------------
+function ie:episode/episode_tick
+
+# ---------------------------------------
 # ----------- DISPLAY SCORE -------------
 # ---------------------------------------
    # Reset the change flag each tick to prevent multiple scores change in the same tick

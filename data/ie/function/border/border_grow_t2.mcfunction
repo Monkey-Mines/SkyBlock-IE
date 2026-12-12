@@ -14,8 +14,8 @@ execute store result storage ie:border size int 1 run scoreboard players get .Bo
 execute store result storage ie:border time int 1 run scoreboard players get .DoMoveSpeed ie_config
 
 # Announce the new achievement to all players
-title @a title {"bold":true,"color":"gold","text":"New Achievement!"}
-title @a subtitle [{"bold":true,"color":"red","italic":true,"selector":"@s"},{"color":"red","italic":true,"text":" Got a Tier 2 Advancement"}]
+title @a title {"color":"gold","text":"New Achievement!"}
+title @a subtitle [{"color":"red","italic":true,"selector":"@s"},{"color":"red","italic":true,"text":" Got a Tier 2 Advancement"}]
 
 # Do the thing
 function ie:border/border_do with storage ie:border

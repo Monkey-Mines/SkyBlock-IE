@@ -19,6 +19,11 @@ scoreboard players set .BorderSize ie_config 4
 function ie:admin/config_default
 
 # ---------------------------------------
+# --------- EPISODE TIMER ----------
+# ---------------------------------------
+function ie:episode/mins_to_ticks
+
+# ---------------------------------------
 # --------- DISPLAY SCOREBOARD ----------
 # ---------------------------------------
    # Preset
