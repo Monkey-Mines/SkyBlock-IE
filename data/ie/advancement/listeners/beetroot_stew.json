@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "unlocked": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "skyblock:farmer/beetroot_stew": true
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "ie:advancements/t2_beetroot_stew"
+  }
+}

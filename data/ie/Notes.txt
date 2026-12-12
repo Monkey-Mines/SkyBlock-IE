@@ -9,3 +9,6 @@
 #minecraft:block.respawn_anchor.charge
 # or
 #minecraft:block.beacon.activate
+
+Score Display Macro: https://share.google/aimode/yrTGPC0PkL26Cw4p5
+Main Discussion: https://share.google/aimode/yXGxTZ1emUckToINT

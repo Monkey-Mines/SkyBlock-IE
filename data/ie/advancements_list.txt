@@ -1,0 +1,91 @@
+Tier 1: Easy — Starter Island & Basic Resources (22 Advancements)
++10 blocks per unlock.
+These are achievable early on your starting island or within your first few bridges, giving you steady early momentum without breaking open the whole void right away.
+minecraft:story/sapling
+minecraft:story/mine_stone
+minecraft:story/furnace
+minecraft:story/torch_time
+minecraft:story/copper
+minecraft:story/smelt_iron
+minecraft:story/lava_bucket
+minecraft:story/zombie_hunter
+minecraft:husbandry/plant_seed
+skyblock:collector/01dirt
+skyblock:collector/01gravel
+skyblock:collector/01stonebrick
+skyblock:collector/03cobblestone
+skyblock:collector/sand
+skyblock:collector/clay
+skyblock:collector/glass_pane
+skyblock:farmer/seedy_place
+skyblock:farmer/wheat
+skyblock:farmer/bread
+skyblock:farmer/sugar_cane
+skyblock:ocean/seagrass
+skyblock:ocean/kelp
+
+Tier 2: Medium — Farms, Exploration & Mid-Game Tech (25 Advancements)
++30 blocks per unlock.
+These require building proper farms, curing villagers, entering the Nether, or bridging out to nearby floating islands and ocean structures.
+minecraft:story/infinite_lava
+minecraft:story/form_obsidian
+minecraft:story/mine_diamond
+minecraft:story/fake_cave
+minecraft:adventure/summon_iron_golem
+skyblock:collector/0dripstone
+skyblock:collector/amethyst
+skyblock:collector/dye
+skyblock:collector/ender_pearl
+skyblock:collector/interior
+skyblock:farmer/beetroot
+skyblock:farmer/beetroot_stew
+skyblock:farmer/melon
+skyblock:farmer/pumpkin
+skyblock:farmer/jack_o_lantern
+skyblock:farmer/bamboo
+skyblock:farmer/sea_pickel
+skyblock:farmer/nether_wart
+skyblock:farmer/nether_wart_block
+skyblock:farmer/honey_blocks
+skyblock:farmer/animal_friends
+skyblock:farmer/suit_up
+skyblock:ocean/bio_fuel
+skyblock:ocean/scute
+skyblock:ocean/turtle_bread
+
+Tier 3: Hard — Major Collections, Bosses & Endgame (14 Advancements)
++200 blocks per unlock.
+These represent multi-episode projects, dangerous structure raids, or full-collection grinds that deserve a huge void expansion.
+minecraft:story/shiny_gear
+minecraft:story/lightning_rod_with_villager_no_fire
+minecraft:husbandry/balanced_diet
+minecraft:husbandry/obtain_netherite_hoe
+minecraft:nether/obtain_ancient_debris
+skyblock:collector/log
+skyblock:collector/rainbow
+skyblock:collector/trade_master
+skyblock:farmer/all_trees
+skyblock:ocean/monument
+skyblock:ocean/guardian
+skyblock:ocean/throw_trident
+skyblock:ocean/very_very_frightening
+skyblock:ocean/head_hunter
+
+
+Starting Border	—	7 blocks worldborder set 7
+Game Start Border - 15 blocks	worldborder set 30 10s
+
+Easy (Tier 1)	22	+10 blocks	worldborder add 20 10s	+220 blocks
+Medium (Tier 2)	25	+30 blocks	worldborder add 60 15s	+750 blocks
+Hard (Tier 3)	14	+200 blocks	worldborder add 400 30s	+2,800 blocks
+
+
+
+# Check if this advancement has already been claimed globally
+execute if score mine_stone border_locks matches 1.. run return 0
+
+# Lock it globally so it can never fire again
+scoreboard players set mine_stone border_locks 1
+
+# Expand the border
+worldborder add 6 2
