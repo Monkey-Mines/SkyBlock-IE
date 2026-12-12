@@ -28,3 +28,5 @@ execute if score .BorderSize ie_config matches 8.. run title @a subtitle [{"bold
 
 # Do the thing
 function ie:border/border_do with storage ie:border
+
+playsound minecraft:entity.lightning_bolt.thunder record @a ~ ~ ~ 10000 1.0

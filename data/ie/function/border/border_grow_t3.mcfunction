@@ -19,3 +19,5 @@ title @a subtitle [{"bold":false,"color":"red","italic":true,"selector":"@s"},{"
 
 # Do the thing
 function ie:border/border_do with storage ie:border
+
+playsound minecraft:block.beacon.activate record @a ~ ~ ~ 10000 1
