@@ -8,4 +8,4 @@ $scoreboard players set .ToggleEpisode10MinWarning ie_config $(w10)
 $scoreboard players set .ToggleEpisode15MinWarning ie_config $(w15)
 
 execute unless score .EpisodeMins ie_config = .OldMins ie_config run function ie:episode/mins_to_ticks
-tellraw @s {"text":"Episode settings saved!","color":"green"}
+execute unless score .EpisodeNumber ie_config matches 1 run tellraw @s {"text":"Episode settings saved!","color":"green"}

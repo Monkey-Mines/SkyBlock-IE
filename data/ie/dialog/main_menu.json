@@ -10,15 +10,6 @@
   "actions": [
     {
       "label": {
-        "text": "Border & Tether Settings"
-      },
-      "action": {
-        "type": "minecraft:run_command",
-        "command": "trigger CommandMenu set 2"
-      }
-    },
-    {
-      "label": {
         "text": "Episode Settings"
       },
       "action": {
@@ -26,6 +17,16 @@
         "command": "trigger CommandMenu set 3"
       }
     },
+    {
+      "label": {
+        "text": "Border & Tether Settings"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CommandMenu set 2"
+      }
+    },
+
     {
       "label": {
         "text": "Sidebar Display"

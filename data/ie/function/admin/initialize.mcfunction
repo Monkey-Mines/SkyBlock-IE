@@ -12,6 +12,7 @@ tellraw @a {"color":"aqua","italic":false,"text":"World Border Incoming!"}
 # Border diameter set
 worldborder set 7
 scoreboard players set .BorderSize ie_config 4
+scoreboard players display name .BorderSize ie_score_display ["",{"text":"World Border:       ","color":"white"},{"text":"4","color":"green"}]
 
 # ---------------------------------------
 # ----------- DEFAULT CONFIGS -----------

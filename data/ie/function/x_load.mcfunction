@@ -1,5 +1,5 @@
 # ------------ Scoreboards ------------
-scoreboard objectives add CommandBook trigger
+#scoreboard objectives add CommandBook trigger
 scoreboard objectives add CommandMenu trigger
 scoreboard objectives add ie_advancement_count dummy
 scoreboard objectives add ie_border_locks dummy
@@ -31,7 +31,7 @@ scoreboard players set #15Min ie_const 18020
 
 team add ie
 
-function ie:admin/command_book_give
+#function ie:admin/command_book_give
 
 tellraw @a {"color":"aqua","bold":true,"text":"SkyBlock Bros: Infinite Epansion Datapack Loaded!"}
 

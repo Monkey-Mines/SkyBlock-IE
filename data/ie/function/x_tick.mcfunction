@@ -57,8 +57,7 @@ execute as @a[scores={CommandMenu=13}] run scoreboard objectives setdisplay side
 execute as @a[scores={CommandMenu=14}] run scoreboard objectives setdisplay sidebar ie_timers
 execute as @a[scores={CommandMenu=15}] run scoreboard objectives setdisplay sidebar
 
-execute as @a[scores={CommandMenu=21}] run scoreboard players set .ToggleEpisodeRecording ie_config 1
-execute as @a[scores={CommandMenu=21}] run tellraw @s {"text":"Episode timer started!","color":"green"}
+execute as @a[scores={CommandMenu=21}] if score .EpisodeTimer ie_timers matches 0 run function ie:episode/episode_start
 execute as @a[scores={CommandMenu=21}] run scoreboard players set .ToggleEpisodeRecording ie_config 1
 execute as @a[scores={CommandMenu=21}] run tellraw @s {"text":"Episode timer started!","color":"green"}
 execute as @a[scores={CommandMenu=22}] run scoreboard players set .ToggleEpisodeRecording ie_config 0
@@ -73,11 +72,11 @@ scoreboard players enable @a CommandMenu
 # ---------------------------------------
 # ------------ COMMAND BOOK -------------
 # ---------------------------------------
-execute as @a[scores={CommandBook=1..2}] at @s run function ie:admin/command_book_give
-scoreboard players enable @a CommandBook
+#execute as @a[scores={CommandBook=1..2}] at @s run function ie:admin/command_book_give
+#scoreboard players enable @a CommandBook
 # Book Replacer
-execute as @a if items entity @s container.* written_book[custom_data] run function ie:admin/command_book_check
-execute as @a if items entity @s weapon.offhand written_book[custom_data] run function ie:admin/command_book_check
+#execute as @a if items entity @s container.* written_book[custom_data] run function ie:admin/command_book_check
+#execute as @a if items entity @s weapon.offhand written_book[custom_data] run function ie:admin/command_book_check
 
 # Debug
 execute as @a[scores={ie_zreload=1..}] run reload

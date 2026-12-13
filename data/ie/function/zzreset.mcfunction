@@ -1,5 +1,5 @@
 #scoreboard players reset *
-scoreboard objectives remove CommandBook
+scoreboard objectives remove CommandMenu
 scoreboard objectives remove ie_advancement_count
 scoreboard objectives remove ie_border_locks
 scoreboard objectives remove ie_config
