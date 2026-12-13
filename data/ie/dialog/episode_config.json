@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Episode Settings",
+  "inputs": [
+    { "type": "minecraft:text", "key": "ep_num", "label": "Episode Number", "initial": "1", "max_length": 10 },
+    { "type": "minecraft:text", "key": "ep_mins", "label": "Episode Length (Mins)", "initial": "60", "max_length": 10 },
+    { "type": "minecraft:boolean", "key": "w1", "label": "1-Min Warning", "initial": false, "on_true": "1", "on_false": "0" },
+    { "type": "minecraft:boolean", "key": "w5", "label": "5-Min Warning", "initial": false, "on_true": "1", "on_false": "0" },
+    { "type": "minecraft:boolean", "key": "w10", "label": "10-Min Warning", "initial": true, "on_true": "1", "on_false": "0" },
+    { "type": "minecraft:boolean", "key": "w15", "label": "15-Min Warning", "initial": false, "on_true": "1", "on_false": "0" }
+  ],
+  "actions": [
+    {
+      "label": "Save",
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "function ie:config/save_episode {ep_num:$(ep_num),ep_mins:$(ep_mins),w1:$(w1),w5:$(w5),w10:$(w10),w15:$(w15)}"
+      }
+    }
+  ]
+}

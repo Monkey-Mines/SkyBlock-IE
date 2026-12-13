@@ -1,6 +1,6 @@
 # ------------ FIRST JOIN ------------
-execute as @a[tag=!ie_firstJoin] if score Initialized ie_config matches 1 run function ie:admin/first_join
-execute as @a[scores={ie_exit=1..}] if score Initialized ie_config matches 1 run tellraw @s [{"bold":true,"color":"aqua","text":"Welcome back to SkyBlock Bros: Infinite Expansion!"}]
+execute as @a[tag=!ie_firstJoin] if score #Initialized ie_config matches 1 run function ie:admin/first_join
+execute as @a[scores={ie_exit=1..}] if score #Initialized ie_config matches 1 run tellraw @s [{"bold":true,"color":"aqua","text":"Welcome back to SkyBlock Bros: Infinite Expansion!"}]
 execute as @a[scores={ie_exit=1..}] run scoreboard players reset @s ie_exit
 
 # ---------------------------------------
@@ -11,7 +11,7 @@ execute as @a[scores={ie_death_trigger=1..}] run function ie:border/border_shrin
 # ---------------------------------------
 # ----------- PLAYER TETHER -------------
 # ---------------------------------------
-execute if score .UseTether ie_config matches 1 run function ie:tether/tether_tick
+execute if score .ToggleTether ie_config matches 1 run function ie:tether/tether_tick
 
 # ---------------------------------------
 # ----------- EPISODE TIMER -------------
@@ -39,6 +39,36 @@ execute if score .Dirty ie_prev matches 1 run function ie:display/score_display_
 # ---------------------------------------
 execute as @a[scores={ie_sidebar_swap=1..}] run function ie:display/sidebar_swap
 scoreboard players enable @a ie_sidebar_swap
+
+
+scoreboard players enable @a CommandMenu
+
+# ---------------------------------------
+# ------------ COMMAND MENU -------------
+# ---------------------------------------
+execute as @a[scores={CommandMenu=1}] run dialog show @s ie:main_menu
+execute as @a[scores={CommandMenu=2}] run function ie:config/dialog_border_open
+execute as @a[scores={CommandMenu=3}] run function ie:config/dialog_episode_open
+execute as @a[scores={CommandMenu=4}] run function ie:config/dialog_sidebar_open
+
+execute as @a[scores={CommandMenu=11}] run scoreboard objectives setdisplay sidebar ie_score_display
+execute as @a[scores={CommandMenu=12}] run scoreboard objectives setdisplay sidebar ie_config
+execute as @a[scores={CommandMenu=13}] run scoreboard objectives setdisplay sidebar ie_border_locks
+execute as @a[scores={CommandMenu=14}] run scoreboard objectives setdisplay sidebar ie_timers
+execute as @a[scores={CommandMenu=15}] run scoreboard objectives setdisplay sidebar
+
+execute as @a[scores={CommandMenu=21}] run scoreboard players set .ToggleEpisodeRecording ie_config 1
+execute as @a[scores={CommandMenu=21}] run tellraw @s {"text":"Episode timer started!","color":"green"}
+execute as @a[scores={CommandMenu=21}] run scoreboard players set .ToggleEpisodeRecording ie_config 1
+execute as @a[scores={CommandMenu=21}] run tellraw @s {"text":"Episode timer started!","color":"green"}
+execute as @a[scores={CommandMenu=22}] run scoreboard players set .ToggleEpisodeRecording ie_config 0
+execute as @a[scores={CommandMenu=22}] run tellraw @s {"text":"Episode timer paused!","color":"yellow"}
+execute as @a[scores={CommandMenu=23}] run scoreboard players set .EpisodeTimer ie_timers 0
+execute as @a[scores={CommandMenu=23}] run tellraw @s {"text":"Episode timer reset to 0!","color":"aqua"}
+
+
+scoreboard players set @a[scores={CommandMenu=1..}] CommandMenu 0
+scoreboard players enable @a CommandMenu
 
 # ---------------------------------------
 # ------------ COMMAND BOOK -------------

@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Infinite Expansion Config Menu"
+  },
+  "external_title": {
+    "text": "Infinite Expansion Menu"
+  },
+  "columns": 1,
+  "actions": [
+    {
+      "label": {
+        "text": "Border & Tether Settings"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CommandMenu set 2"
+      }
+    },
+    {
+      "label": {
+        "text": "Episode Settings"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CommandMenu set 3"
+      }
+    },
+    {
+      "label": {
+        "text": "Sidebar Display"
+      },
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger CommandMenu set 4"
+      }
+    }
+  ]
+}

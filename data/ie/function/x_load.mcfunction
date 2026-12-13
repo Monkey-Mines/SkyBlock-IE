@@ -1,5 +1,6 @@
 # ------------ Scoreboards ------------
 scoreboard objectives add CommandBook trigger
+scoreboard objectives add CommandMenu trigger
 scoreboard objectives add ie_advancement_count dummy
 scoreboard objectives add ie_border_locks dummy
 scoreboard objectives add ie_config dummy
@@ -32,9 +33,9 @@ team add ie
 
 function ie:admin/command_book_give
 
-# ------------ INITIALIZATION CHECK ------------
-execute unless score Initialized ie_config matches 1 run tellraw @a {"text":"------------------------------"}
-execute unless score Initialized ie_config matches 1 run tellraw @a [{"color":"yellow","italic":true,"text":"Would you like to run the initialization now? "},{"color":"red","italic":true,"text":"(OP Required)"}]
-execute unless score Initialized ie_config matches 1 run tellraw @a {"bold":true,"click_event":{"action":"run_command","command":"function ie:admin/initialize"},"color":"green","text":"[INITIALIZE]"}
-
 tellraw @a {"color":"aqua","bold":true,"text":"SkyBlock Bros: Infinite Epansion Datapack Loaded!"}
+
+# ------------ INITIALIZATION CHECK ------------
+execute unless score #Initialized ie_config matches 1 run tellraw @a {"text":"------------------------------"}
+execute unless score #Initialized ie_config matches 1 run tellraw @a [{"color":"yellow","italic":true,"text":"Would you like to run the initialization now? "},{"color":"red","italic":true,"text":"(OP Required)"}]
+execute unless score #Initialized ie_config matches 1 run tellraw @a {"bold":true,"click_event":{"action":"run_command","command":"function ie:admin/initialize"},"color":"green","text":"[INITIALIZE]"}

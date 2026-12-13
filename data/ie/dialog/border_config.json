@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Border & Tether Settings",
+  "inputs": [
+    { "type": "minecraft:text", "key": "t1", "label": "Border Grow T1", "initial": "10", "max_length": 10 },
+    { "type": "minecraft:text", "key": "t2", "label": "Border Grow T2", "initial": "30", "max_length": 10 },
+    { "type": "minecraft:text", "key": "t3", "label": "Border Grow T3", "initial": "200", "max_length": 10 },
+    { "type": "minecraft:text", "key": "shrink", "label": "Border Shrink", "initial": "10", "max_length": 10 },
+    { "type": "minecraft:text", "key": "speed", "label": "Border Move Speed", "initial": "5", "max_length": 10 },
+    { "type": "minecraft:boolean", "key": "tether_on", "label": "Enable Tether", "initial": false, "on_true": "1", "on_false": "0" },
+    { "type": "minecraft:text", "key": "dist", "label": "Tether Distance", "initial": "100", "max_length": 10 }
+  ],
+  "actions": [
+    {
+      "label": "Save",
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "function ie:config/save_border {t1:$(t1),t2:$(t2),t3:$(t3),shrink:$(shrink),speed:$(speed),dist:$(dist),tether_on:$(tether_on)}"
+      }
+    }
+  ]
+}
