@@ -1,1 +1,1 @@
-function ie:advancements/claim {key:"02gravel",tier:1,title:"Gravel"}
+function ie:advancements/claim {key:"01gravel",tier:1,title:"Gravel"}
