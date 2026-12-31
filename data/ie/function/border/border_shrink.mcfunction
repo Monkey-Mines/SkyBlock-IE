@@ -5,13 +5,14 @@ execute as @a[scores={ie_death_trigger=1..}] run scoreboard players reset @s ie_
 scoreboard players operation .TempShrink ie_config = @s ie_death_count
 scoreboard players operation .TempShrink ie_config *= #10 ie_const
 
+# Maximum shrink size
+execute if score .TempShrink ie_config matches 25.. run scoreboard players set .TempShrink ie_config 25
+
 # Shrink the border by the calculated amount (don't let it get below 7 blocks)
 scoreboard players operation .BorderSize ie_config -= .TempShrink ie_config
 
 # Minimum border size
 execute if score .BorderSize ie_config matches ..6 run scoreboard players set .BorderSize ie_config 7
-# Maximum shrink size
-execute if score .TempShrink ie_config matches 25.. run scoreboard players set .TempShrink ie_config 25
 
 # Calculate the border move speed
 scoreboard players operation .DoMoveSpeed ie_config = .BorderMoveSpeed ie_config
